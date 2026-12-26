@@ -1,16 +1,12 @@
 # 👋 Hello!
 
-I'm Bruno Paz, a Software Engineer and Tech Lead from Porto, Portugal 🇵🇹. 
+I'm Bruno Paz, a Software Engineer/Tech Lead from Porto, Portugal 🇵🇹. 
 
-🔭 Building [draftsman](https://github.com/brpaz/draftsman) · 🌱 Learning Rust
+Building web applications for more than 15 years with experience in multiple sectors from B2B, Travel, Payments and Healthcare.
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+Passionate about everything Tech and believer in using technology to make the word a better place for everyone.
+
+---
 
 ### 👨‍💻 What I do
 
@@ -20,10 +16,14 @@ I'm Bruno Paz, a Software Engineer and Tech Lead from Porto, Portugal 🇵🇹.
 use
 - ✍️ **Writing** about tech on [my blog](https://brunopaz.dev/blog)
 
+---
+
 ### 💖 Support
 
 If my open source work helps you, [sponsor me on GitHub](https://github.com/sponsors/brpaz) or [buy me a
 coffee](https://www.buymeacoffee.com/Z1Bu6asGV).
+
+---
 
 ### 📫 Get in touch
 
