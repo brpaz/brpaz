@@ -1,72 +1,31 @@
-## 👋 Hello!
+# 👋 Hello!
 
-My name is Bruuno Paz, and I am a Software Engineer from Porto, Portugal. 🇵🇹
+I'm Bruno Paz, a Software Engineer and Tech Lead from Porto, Portugal 🇵🇹. 
 
-I am passionate about everything tech and I am eager to learn new things. I have a particular interest in everything related to Engineering practices, CI/CD, DevOps, automation, and more recently Web3 and decentralized Web.
+🔭 Building [draftsman](https://github.com/brpaz/draftsman) · 🌱 Learning Rust
 
-The languages I am mostly familiar with are **Golang**, **PHP (Symfony Framework)** and **Javascript/NodeJS**. Also have some professional experience with **Java**. Want to get my hands dirty with **Rust** one day.
-
-I strongly believe in tech and programming as a way to improve people's lives and that´s my main focus.
-
----
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ### 👨‍💻 What I do
 
-* :briefcase: **Tech Lead** at [SWORD Health](https://swordhealth.com/). Former Senior Web Engineer and Engineering manager at [JumiaPay](https://pay.jumia.com.ng)
+- 💼 **Tech Lead who still codes:** I run roadmaps, make architecture calls and help engineers grow
+- 🛠️ **Building** APIs, microservices and the infrastructure that runs them
+- 🌍 **Open source:** giving back to the community with [tools and libraries](https://github.com/brpaz?tab=repositories) that others can
+use
+- ✍️ **Writing** about tech on [my blog](https://brunopaz.dev/blog)
 
+### 💖 Support
 
-* 🌍 **Open Source**
-  * [Ulauncher Extensions](https://ext.ulauncher.io/) - [ulauncher-github](https://github.com/brpaz/ulauncher-github), [ulauncher-brotab](https://ext.ulauncher.io/-/github-brpaz-ulauncher-brotab) and many more.
-  * GitHub Actions: [Hadolint](https://github.com/brpaz/hadolint-action), [Container Structure Tests](https://github.com/brpaz/structure-tests-action) ...
-  * VS Code Extensions: [DevHints](https://marketplace.visualstudio.com/items?itemName=brpaz.devhints), [Contextual Snips](https://github.com/brpaz/vscode-contextual-snips)
+If my open source work helps you, [sponsor me on GitHub](https://github.com/sponsors/brpaz) or [buy me a
+coffee](https://www.buymeacoffee.com/Z1Bu6asGV).
 
-* ✍️ **Writting**
-  * I like writting about my discoveries and tech in general. You can find my articles on [Dev](https://dev.to/brpaz).
-* 📚 **Learning**: Kubernetes, NuxtJS, NestJS
-* 🚧 **Next projects** Build my own SaaS, from "Idea to production". Still looking for a good idea.
+### 📫 Get in touch
 
----
-
-### :computer: Favorite Tech Stack
-
-These are my favorite tech stack for building all kinds of stuff.
-
-* **Backend:** - Golang, PHP (Symfony Framework), NestJS
-* **Frontend** - NuxtJS, Astro (static sites) and Tailwind CSS
-* **Scripting** - Golang, Python
-* **Datastores** - PostgresSQL, Redis, ElasticSearch
-* **Infrastucture:** -  Docker, Kubernetes, Terraform, Ansible
-* **Cloud Providers:** - Google Cloud, DigitalOcean, Hetzner, Cloudflare
-* **Storage** - Google Cloud Storage, Cloudinary
-* **Observability** -  Prometheus, Grafana stack (Grafana, Loki and Tempo)
-* **Tools:** - GitHub, GitLab, JetBrains IDEs, VS Code
-* **Content Management** - Strapi
-* **Other** - Linux
-
----
-
-### 🌅 Hobbies
-
-* ⚽ Sports (Playing, Watching, and following FC Porto, everywhere 🔵⚪!)
-* 📺 TV Shows
-* 🏃 Walking/Jogging and other activities outside
-* 🧑🏻‍🤝‍🧑🏽 Being with Friends (Dinners, etc)
-
----
-
-### 💰 Support me
-
-If any of my Open source work was useful to you, I would be glad to have your support. It will help me keep motivated to keep sharing stuff with the community.
-
-You can Sponsor me here on [GitHub](https://github.com/sponsors/brpaz) or if you prefer a one-time donation, you can [Buy me a Coffee](https://www.buymeacoffee.com/Z1Bu6asGV).
-
-
-
----
-
-### :envelope: Get in touch
-
-I am in many places online, but here are where I am most active. Feel free to contact me.
-
-* [Website](https://brunopaz.dev) | [Email](oss@brunopaz.dev)
-
+- 🌐 [Website](https://brunopaz.dev)
+- 📧 [Email](mailto:oss@brunopaz.dev)
